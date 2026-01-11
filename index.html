@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Autonomous Dev Kit - What AI coding tools promised. What this one delivers.">
+  <title>Autonomous Dev Kit</title>
+
+  <!-- Critical CSS -->
+  <style>
+    :root {
+      --bg-primary: #0a0a0a;
+      --text-primary: #e0e0e0;
+      --accent-primary: #00ff88;
+    }
+    body {
+      font-family: 'JetBrains Mono', monospace;
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      margin: 0;
+    }
+    .site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      background: var(--bg-primary);
+      border-bottom: 1px solid #333;
+      padding: 1rem;
+      z-index: 100;
+    }
+  </style>
+
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components/header.css">
+  <link rel="stylesheet" href="css/components/footer.css">
+  <link rel="stylesheet" href="css/pages/landing.css">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Autonomous Dev Kit">
+  <meta property="og:description" content="What AI coding tools promised. What this one delivers.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://thetreygoff.github.io/autonomous-dev-kit-site/">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Autonomous Dev Kit">
+  <meta name="twitter:description" content="What AI coding tools promised. What this one delivers.">
+
+  <!-- Theme -->
+  <meta name="theme-color" content="#0a0a0a">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <script type="module" src="js/main.js" defer></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a href="/" class="nav__logo">Autonomous Dev Kit</a>
+      <a href="https://github.com/thetreygoff/autonomous-dev-kit" class="nav__github" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-headline">
+      <div class="hero__content">
+        <h1 id="hero-headline" class="hero__headline">
+          What AI coding tools <span class="accent">promised.</span><br>
+          What this one <span class="accent">delivers.</span>
+        </h1>
+        <p class="hero__subhead">
+          Hours of autonomous coding. Zero babysitting. Code that ships.
+        </p>
+        <a href="https://github.com/thetreygoff/autonomous-dev-kit" class="hero__cta" target="_blank" rel="noopener">
+          View on GitHub &rarr;
+        </a>
+      </div>
+
+      <div class="hero__terminal" role="img" aria-label="Terminal showing Autonomous Dev Kit in action">
+        <div class="terminal__header">
+          <span class="terminal__dot terminal__dot--red"></span>
+          <span class="terminal__dot terminal__dot--yellow"></span>
+          <span class="terminal__dot terminal__dot--green"></span>
+        </div>
+        <div class="terminal__body">
+          <div class="terminal__line">
+            <span class="terminal__prompt">$ </span>
+            <span class="terminal__command">claude "Build a dashboard with auth"</span>
+          </div>
+          <div class="terminal__line terminal__output">
+            Analyzing requirements...
+          </div>
+          <div class="terminal__line terminal__output">
+            Creating implementation plan...
+          </div>
+          <div class="terminal__line terminal__output">
+            [2h 34m] Building components...
+          </div>
+          <div class="terminal__line terminal__output">
+            [2h 47m] Running tests... 47/47 passed
+          </div>
+          <div class="terminal__line terminal__output">
+            [2h 52m] Code review complete. Shipping.
+          </div>
+          <div class="terminal__line">
+            <span class="terminal__prompt">$ </span>
+            <span class="terminal__command terminal__cursor">_</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="fork" aria-labelledby="fork-heading">
+      <div class="fork__container">
+        <h2 id="fork-heading" class="fork__heading">Choose your path</h2>
+        <div class="fork__grid">
+          <a href="vibe-coder.html" class="fork__card">
+            <span class="fork__icon" aria-hidden="true">&#x2728;</span>
+            <h3 class="fork__title">I want AI to build for me</h3>
+            <p class="fork__description">
+              See how it works. See what it built. Copy three commands and start shipping.
+            </p>
+            <span class="fork__link">
+              Get started &rarr;
+            </span>
+          </a>
+          <a href="dev.html" class="fork__card">
+            <span class="fork__icon" aria-hidden="true">&#x2699;</span>
+            <h3 class="fork__title">I want to understand & customize</h3>
+            <p class="fork__description">
+              Architecture. Protocol. Extension points. Make it yours.
+            </p>
+            <span class="fork__link">
+              Dive deeper &rarr;
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Built with the Autonomous Dev Kit</p>
+    <a href="https://github.com/thetreygoff/autonomous-dev-kit" target="_blank" rel="noopener">GitHub</a>
+  </footer>
+</body>
+</html>

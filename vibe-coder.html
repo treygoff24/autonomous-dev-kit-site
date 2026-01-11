@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Get started with Autonomous Dev Kit - AI that builds for you.">
+  <title>Get Started | Autonomous Dev Kit</title>
+
+  <!-- Critical CSS -->
+  <style>
+    :root {
+      --bg-primary: #0a0a0a;
+      --text-primary: #e0e0e0;
+      --accent-primary: #00ff88;
+    }
+    body {
+      font-family: 'JetBrains Mono', monospace;
+      background: var(--bg-primary);
+      color: var(--text-primary);
+      margin: 0;
+    }
+    .site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      background: var(--bg-primary);
+      border-bottom: 1px solid #333;
+      padding: 1rem;
+      z-index: 100;
+    }
+  </style>
+
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components/header.css">
+  <link rel="stylesheet" href="css/components/footer.css">
+  <link rel="stylesheet" href="css/pages/vibe-coder.css">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Get Started | Autonomous Dev Kit">
+  <meta property="og:description" content="Get started with Autonomous Dev Kit - AI that builds for you.">
+  <meta property="og:type" content="website">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Get Started | Autonomous Dev Kit">
+  <meta name="twitter:description" content="Get started with Autonomous Dev Kit - AI that builds for you.">
+
+  <!-- Theme -->
+  <meta name="theme-color" content="#0a0a0a">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <script type="module" src="js/main.js" defer></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a href="/" class="nav__logo">Autonomous Dev Kit</a>
+      <a href="https://github.com/thetreygoff/autonomous-dev-kit" class="nav__github" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Breadcrumb -->
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Home</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">Get Started</span>
+    </nav>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <h1 class="page-hero__title">You describe it. It builds it. You ship it.</h1>
+      <p class="page-hero__subtitle">No configuration. No babysitting. Just working software.</p>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works" aria-labelledby="how-heading">
+      <div class="container">
+        <h2 id="how-heading" class="section-heading">How it works</h2>
+        <div class="steps">
+          <div class="step">
+            <span class="step__number">1</span>
+            <h3 class="step__title">Describe what you want</h3>
+            <p class="step__description">Write a simple description of your project. No special syntax needed.</p>
+          </div>
+          <div class="step">
+            <span class="step__number">2</span>
+            <h3 class="step__title">It creates a plan</h3>
+            <p class="step__description">The kit analyzes your description and creates a detailed implementation plan.</p>
+          </div>
+          <div class="step">
+            <span class="step__number">3</span>
+            <h3 class="step__title">It builds autonomously</h3>
+            <p class="step__description">Write code, run tests, fix issues, review quality. Hours of work, zero babysitting.</p>
+          </div>
+          <div class="step">
+            <span class="step__number">4</span>
+            <h3 class="step__title">You ship it</h3>
+            <p class="step__description">Review the finished product and deploy. Working software, ready to go.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Start -->
+    <section class="quickstart" aria-labelledby="quickstart-heading">
+      <div class="container">
+        <h2 id="quickstart-heading" class="section-heading">Quick start</h2>
+        <p class="quickstart__intro">Three commands. That's it.</p>
+        <div class="code-block">
+          <div class="code-block__header">
+            <span>Terminal</span>
+            <button class="code-block__copy" data-copy aria-label="Copy to clipboard">Copy</button>
+          </div>
+          <pre class="code-block__body"><code><span class="code-comment"># Clone the kit to your Claude config</span>
+git clone https://github.com/thetreygoff/autonomous-dev-kit ~/.claude
+
+<span class="code-comment"># Go to your project (or create a new one)</span>
+cd your-project
+
+<span class="code-comment"># Tell Claude what to build</span>
+claude "Read AUTONOMOUS_BUILD_CLAUDE.md and build [your idea]"</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- Examples Gallery -->
+    <section class="examples" aria-labelledby="examples-heading">
+      <div class="container">
+        <h2 id="examples-heading" class="section-heading">What it's built</h2>
+        <div class="examples__grid">
+          <article class="example-card">
+            <div class="example-card__image" style="background: linear-gradient(135deg, var(--bg-tertiary) 0%, #1a2a1a 100%);"></div>
+            <div class="example-card__content">
+              <h3 class="example-card__title">Dashboard App</h3>
+              <p class="example-card__description">Full-stack dashboard with auth, charts, and real-time data.</p>
+              <span class="example-card__badge">Built in 3h</span>
+            </div>
+          </article>
+          <article class="example-card">
+            <div class="example-card__image" style="background: linear-gradient(135deg, var(--bg-tertiary) 0%, #1a1a2a 100%);"></div>
+            <div class="example-card__content">
+              <h3 class="example-card__title">CLI Tool</h3>
+              <p class="example-card__description">Command-line utility with subcommands, config, and tests.</p>
+              <span class="example-card__badge">Built in 1.5h</span>
+            </div>
+          </article>
+          <article class="example-card">
+            <div class="example-card__image" style="background: linear-gradient(135deg, var(--bg-tertiary) 0%, #2a1a1a 100%);"></div>
+            <div class="example-card__content">
+              <h3 class="example-card__title">API Service</h3>
+              <p class="example-card__description">REST API with validation, auth, and database integration.</p>
+              <span class="example-card__badge">Built in 2h</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+      <div class="container">
+        <h2>Ready to try it?</h2>
+        <div class="cta-section__buttons">
+          <a href="https://github.com/thetreygoff/autonomous-dev-kit" class="btn btn--primary" target="_blank" rel="noopener">
+            View on GitHub &rarr;
+          </a>
+          <a href="dev.html" class="btn btn--secondary">
+            See how it works under the hood &rarr;
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Built with the Autonomous Dev Kit</p>
+    <a href="https://github.com/thetreygoff/autonomous-dev-kit" target="_blank" rel="noopener">GitHub</a>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,25 @@
+/* css/components/footer.css */
+.site-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-16) var(--space-4);
+  background: var(--bg-secondary);
+  border-top: 1px solid var(--border-color);
+  text-align: center;
+}
+
+.site-footer p {
+  color: var(--text-secondary);
+  font-size: var(--font-size-sm);
+}
+
+.site-footer a {
+  color: var(--accent-secondary);
+  font-size: var(--font-size-sm);
+}
+
+.site-footer a:hover {
+  color: var(--accent-primary);
+}
